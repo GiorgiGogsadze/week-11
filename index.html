@@ -1,11 +1,90 @@
 <!doctype html>
-<html lang="en">
+<html lang="ka">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <meta name="theme-color" content="#f7f5ef" />
+    <title>დინო რბოლა</title>
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
   </head>
-  <body></body>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="დინო რბოლა">
+          <span class="brand-icon" aria-hidden="true">✦</span>
+          <span>პატარა <strong>დინო</strong></span>
+        </a>
+        <span class="topbar-note"
+          ><span class="live-dot"></span> უდაბნოში სირბილი</span
+        >
+      </header>
+
+      <section class="game-card" aria-label="დინოზავრის თამაში">
+        <div class="game-heading">
+          <div>
+            <p class="eyebrow">მოემზადე თავგადასავლისთვის</p>
+            <h1>გაიქეცი, დინო!</h1>
+            <p class="subtitle">
+              გადახტი კაქტუსებს და ნახე, რამდენად შორს წახვალ.
+            </p>
+          </div>
+          <div class="scoreboard" aria-label="ქულები">
+            <div class="score-item">
+              <span class="score-label">ქულა</span>
+              <strong id="score">00000</strong>
+            </div>
+            <span class="score-divider"></span>
+            <div class="score-item best-score">
+              <span class="score-label">რეკორდი</span>
+              <strong id="best-score">00000</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="game-frame">
+          <canvas
+            id="game-canvas"
+            aria-label="თამაში: space-ით გადახტი კაქტუსებს, Z-ით ესროლე ცეცხლი ხეებს"
+          ></canvas>
+          <div class="game-overlay" id="game-overlay">
+            <div class="overlay-content">
+              <span class="overlay-icon" id="overlay-icon" aria-hidden="true"
+                >🦖</span
+              >
+              <p class="overlay-kicker" id="overlay-kicker">უდაბნო გელოდება</p>
+              <h2 id="overlay-title">დავიწყოთ სირბილი?</h2>
+              <p id="overlay-description">
+                კაქტუსზე გადასახტომად დააჭირე Space-ს, ხისთვის კი Z-ს.
+              </p>
+              <button class="start-button" id="start-button" type="button">
+                <span id="button-label">თამაშის დაწყება</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+          <div class="play-hint" id="play-hint" aria-hidden="true">
+            <kbd>SPACE / ↑</kbd><span>გადახტომა</span>
+            <kbd>Z</kbd><span>ცეცხლი</span>
+          </div>
+        </div>
+
+        <div class="game-footer">
+          <div class="tip">
+            <span class="tip-icon" aria-hidden="true">💡</span>
+            <span
+              ><strong>რჩევა:</strong> კაქტუსს გადახტი, ხეს კი Z-ით ესროლე!</span
+            >
+          </div>
+          <span class="control-note">
+            <kbd>SPACE / ↑</kbd> გადახტომა <kbd>Z</kbd> ცეცხლი
+          </span>
+        </div>
+      </section>
+
+      <footer class="page-footer">
+        პატარა ნაბიჯები, დიდი თავგადასავლები <span aria-hidden="true">✦</span>
+      </footer>
+    </main>
+  </body>
 </html>
